@@ -1,0 +1,32 @@
+.h1{font-size: xx-large;}
+nav ul {list-style: none;
+margin: 0;
+padding: 0;
+display: flex;
+justify-content: space-between;}
+nav li {margin-right: 2em;}
+nav a {text-decoration: none;
+    font-size: large;
+color: rgb(243, 14, 14);
+background-color: rgb(168, 168, 230);}
+nav a:hover {color: blue;}
+/* general styles - Applied to all pages */
+
+html{background-image: url('image/Toyota\ GR\ Supra.jpg'), url('image/Audi\ A5\ Sportback.jpg'), url('image/Honda\ CR-V\ Hybrid.jpg'), url('image/Suzuki\ S-Cross\ Hybrid.jpg');
+background-position: top left, top right, bottom left, bottom right;
+background-repeat: no-repeat;
+background-size: 50% 50%, 50% 50%, 50% 50%, 50% 50%;
+height: 100vh;}
+.para{color: rgb(240, 224, 5);
+font-size: xx-large;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;}
+.body{color: rgb(240, 224, 5);
+    font-size: x-large;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
