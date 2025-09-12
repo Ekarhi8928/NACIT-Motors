@@ -66,7 +66,7 @@ background-color: rgb(168, 168, 230);}
 nav a:hover {color: blue;}
 /* general styles - Applied to all pages */
 
-html{background-image: url('image/Toyota\ GR\ Supra.jpg'), url('image/Audi\ A5\ Sportback.jpg'), url('image/Honda\ CR-V\ Hybrid.jpg'), url('image/Suzuki\ S-Cross\ Hybrid.jpg');
+html{background-image: url('media/Toyota\ GR\ Supra.jpg'), url('media/Audi\ A5\ Sportback.jpg'), url('media/Honda\ CR-V\ Hybrid.jpg'), url('media/Suzuki\ S-Cross\ Hybrid.jpg');
 background-position: top left, top right, bottom left, bottom right;
 background-repeat: no-repeat;
 background-size: 50% 50%, 50% 50%, 50% 50%, 50% 50%;
@@ -85,4 +85,5 @@ align-items: center;}
     align-items: center;
     }
   
+
 
